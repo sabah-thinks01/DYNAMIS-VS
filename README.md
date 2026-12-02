@@ -80,3 +80,5 @@ This is a hackathon prototype.
 - Some pages still use mock/sample data
 - Competitor search for agri-input categories returns limited results
 - Map location search is limited to India
+
+#Team MythOS
